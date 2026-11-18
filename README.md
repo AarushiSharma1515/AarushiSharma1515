@@ -5,7 +5,7 @@
 🌱 **Currently learning:** The mathematics behind Deep Learning (CNNs).
 
 ### 💻 Tech Stack
-* **Languages:** Python, C++, R, SQL
+* **Languages:** Python, SQL
 * **Deep Learning & Vision:** PyTorch, TensorFlow, OpenCV, YOLOv8, U-Net, ONNX
 * **Machine Learning & Data:** Scikit-Learn, LightGBM, Pandas, NumPy, Matplotlib
 * **Backend & APIs:** FastAPI, Uvicorn, Pydantic, SQLAlchemy
