@@ -24,4 +24,3 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarushi-sharma-ml/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarushi.s150804@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=read-it-later&logoColor=white)](https://drive.google.com/file/d/105aUvc1ZlJl4AQByD4fBs6T3AhywMx-X/view?usp=sharing)
